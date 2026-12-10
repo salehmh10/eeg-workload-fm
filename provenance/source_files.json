@@ -1,0 +1,376 @@
+{
+  "scope": "Curated source files, saved metric tables and figure code only; originals unchanged",
+  "source_main_tex_sha256": "a3702d61740436fefb195824a2dd32c1bb6d772bc2d26924c63aed8bfa1c3946",
+  "copied_files": [
+    {
+      "source": "src/classic_experiments.py",
+      "release": "src/classic_experiments.py",
+      "sha256": "cc7b42e1d69f2927043aaa3defc6326cffa57f6a4d8209cc2d762722496ee002"
+    },
+    {
+      "source": "src/fold_preprocessing.py",
+      "release": "src/fold_preprocessing.py",
+      "sha256": "24d275ce7c796f8fa9d7d72569d005d77e7a520095aa733c03f39f8ac735dca6"
+    },
+    {
+      "source": "src/feature_flow.py",
+      "release": "src/feature_flow.py",
+      "sha256": "146e82d71241001ddde24524a0f3cd820a6c5aa8e8899a786527b7643eec6bcd"
+    },
+    {
+      "source": "src/flow_diagnostics.py",
+      "release": "src/flow_diagnostics.py",
+      "sha256": "c2c8b4cb549b1709e85177579d55add4a2462f011ce0ccc8aa6ee80a9c4afa2f"
+    },
+    {
+      "source": "src/conditional_transformer_flow.py",
+      "release": "src/conditional_transformer_flow.py",
+      "sha256": "d952f950407948c353d27ae464845249832cee4cfbd2475e945a58489fc660be"
+    },
+    {
+      "source": "src/medium_feature_flow.py",
+      "release": "src/medium_feature_flow.py",
+      "sha256": "53750fdc7e386263051b5cc4cd3e84641a532611dfa42f2eace5a60d121972e8"
+    },
+    {
+      "source": "src/medium_selection.py",
+      "release": "src/medium_selection.py",
+      "sha256": "b590793365903e75bc9e1cdfaed14761eeae1983d1f9884726dd89722ecc052d"
+    },
+    {
+      "source": "scripts/prepare_reference_pipeline.py",
+      "release": "scripts/prepare_reference_pipeline.py",
+      "sha256": "32ab0c9cba942a784a93ef336555fba463e572968a46e38f0b9e70422987e1b6"
+    },
+    {
+      "source": "scripts/run_adapted_pipeline.py",
+      "release": "scripts/run_adapted_pipeline.py",
+      "sha256": "7f85bea684382bf384d3a7bf3ee3b596fbb7b1ed3bcd12c688135884ccc37200"
+    },
+    {
+      "source": "scripts/adapted_stage.py",
+      "release": "scripts/adapted_stage.py",
+      "sha256": "d228ea2de68a0f2ccc5e6b0f98fe046e99621907f5d75e9de686f41f9f803fb3"
+    },
+    {
+      "source": "scripts/finalize_stages_3_5.py",
+      "release": "scripts/finalize_stages_3_5.py",
+      "sha256": "99dcde33c90eb5a99d5194bbc01628b76a9d30420557a2ee1e59ddf5a704f4f5"
+    },
+    {
+      "source": "scripts/run_stages_6_7.py",
+      "release": "scripts/run_stages_6_7.py",
+      "sha256": "efc4dac2430b86abda4f9f38af00bb0be7d8a7e72db03211c92c894fe81e8321"
+    },
+    {
+      "source": "scripts/summarize_stages_6_7.py",
+      "release": "scripts/summarize_stages_6_7.py",
+      "sha256": "5dc5544fdaef4f634aa90f40ec1e2cd246066047aaf5912311d1319293570d33"
+    },
+    {
+      "source": "scripts/run_stages_8_10.py",
+      "release": "scripts/run_stages_8_10.py",
+      "sha256": "eca25a0fbd6be817bf3500d951e8aa7b4e66f03fec3ba3066e698147c1011fd4"
+    },
+    {
+      "source": "scripts/summarize_stages_8_10.py",
+      "release": "scripts/summarize_stages_8_10.py",
+      "sha256": "d4d788c6673eae787e63252fa0d8183b61cd6d3d62e1979bcd587de69172b5f3"
+    },
+    {
+      "source": "scripts/run_feature_transformer.py",
+      "release": "scripts/run_feature_transformer.py",
+      "sha256": "0a111d4f081dc306031d2a412e007967cda0375b2362dbd31cc6e1fd7f26b1b7"
+    },
+    {
+      "source": "scripts/summarize_feature_transformer.py",
+      "release": "scripts/summarize_feature_transformer.py",
+      "sha256": "a61c6947ff6f1fdcfa15b08ebef534b7942a43b4b27acde0dbadcd881dd9b945"
+    },
+    {
+      "source": "scripts/run_augmentation_sweep.py",
+      "release": "scripts/run_augmentation_sweep.py",
+      "sha256": "5fe356ac4d3211149b675c0b0a178384c58ec41b1482870499cfb25372390903"
+    },
+    {
+      "source": "scripts/audit_augmentation_sweep.py",
+      "release": "scripts/audit_augmentation_sweep.py",
+      "sha256": "404a71209833538bbfdb4dd10d672ef01a82d46f5b98f8627f39cbfaa3255805"
+    },
+    {
+      "source": "scripts/prepare_within_subject_data.py",
+      "release": "scripts/prepare_within_subject_data.py",
+      "sha256": "41b1dac3ba6eb259405fe7d17b128e87f2080efe616acca7e0241c8b109faec5"
+    },
+    {
+      "source": "scripts/run_within_subject.py",
+      "release": "scripts/run_within_subject.py",
+      "sha256": "70a0271a98ab0bce02e3bef7b3e025a17f6cea8b8e63ad66b56f1fe7e22bff0f"
+    },
+    {
+      "source": "scripts/audit_within_subject.py",
+      "release": "scripts/audit_within_subject.py",
+      "sha256": "86ec05bf90ac8dfffabb0bbca23dbb710ef33b46d55587d106f276fa49e70d9a"
+    },
+    {
+      "source": "scripts/run_within_medium_fm.py",
+      "release": "scripts/run_within_medium_fm.py",
+      "sha256": "4fb8a68835047b52d8a02e651f319d8ca4b446319860ca70b2a39578d341a664"
+    },
+    {
+      "source": "scripts/evaluate_medium_light.py",
+      "release": "scripts/evaluate_medium_light.py",
+      "sha256": "476adba9fc335027614b37c098e2a078bb10ba3de9f65fe4787340ebbb20d609"
+    },
+    {
+      "source": "scripts/audit_within_medium_fm.py",
+      "release": "scripts/audit_within_medium_fm.py",
+      "sha256": "7add24e198e3bb900a1ae0ee677d820bb789039ba70fe8ebddddb29008f376d7"
+    },
+    {
+      "source": "scripts/report_within_medium_fm.py",
+      "release": "scripts/report_within_medium_fm.py",
+      "sha256": "0a3462a283a2f61520118d8007185603e98359eb3e8bec35aa56ff18b44cb7ba"
+    },
+    {
+      "source": "scripts/run_medium_sweep_10x.py",
+      "release": "scripts/run_medium_sweep_10x.py",
+      "sha256": "3795c584f4998b9353c16ca1f6ccceda486450938a897e7c896955a6bf8cd820"
+    },
+    {
+      "source": "scripts/test_augmentation_sweep.py",
+      "release": "scripts/test_augmentation_sweep.py",
+      "sha256": "2d25732bedf9e78321e344b6f4b90fa662991a8c9401305790390c4280b94bf3"
+    },
+    {
+      "source": "scripts/test_medium_sweep_10x.py",
+      "release": "scripts/test_medium_sweep_10x.py",
+      "sha256": "c0e12de1a6793092b69876f14696e3397bfcec77a6db50ec4ffe75d3c0d6bb73"
+    },
+    {
+      "source": "scripts/test_within_medium_fm.py",
+      "release": "scripts/test_within_medium_fm.py",
+      "sha256": "6d6ec5f9f3a7c24d8355aed64f15a43a1f7f6d4153ff15290096bea7a2e39749"
+    },
+    {
+      "source": "configs/stages_6_7_v1.json",
+      "release": "configs/stages_6_7_v1.json",
+      "sha256": "c906513824aeea5330c2b1da82dfde2119c84d45f68a735d150f2038c3dc14d3"
+    },
+    {
+      "source": "configs/stages_8_10_v1.json",
+      "release": "configs/stages_8_10_v1.json",
+      "sha256": "1260d27d789e49c4e780e45d8b0168168e868ac17f29d4f61d0de426a481bc1c"
+    },
+    {
+      "source": "configs/feature_transformer_v1.json",
+      "release": "configs/feature_transformer_v1.json",
+      "sha256": "d6e5a45a54c31071b096ed9fc06ce801f920af6be4a646194fccebd6d2c8a806"
+    },
+    {
+      "source": "configs/within_medium_fm_v1.json",
+      "release": "configs/within_medium_fm_v1.json",
+      "sha256": "96c1b6efaf51795faf45a4fec91dcdfa37039a1814725fb1705c250733f77496"
+    },
+    {
+      "source": "configs/within_medium_fm_10x_v1.json",
+      "release": "configs/within_medium_fm_10x_v1.json",
+      "sha256": "505b298025320086ee917a691584c2b19ba444d6918e683a64e7049b2d748791"
+    },
+    {
+      "source": "reports/augmentation_sweep_1to5_v1/fixed_ratio_summary.tsv",
+      "release": "saved_results/augmentation_sweep_1to5_v1/fixed_ratio_summary.tsv",
+      "sha256": "02c7552297feb12168643c0a43a857093daab0badc25215190425bfacae5d8b8"
+    },
+    {
+      "source": "reports/augmentation_sweep_1to5_v1/selected_summary.tsv",
+      "release": "saved_results/augmentation_sweep_1to5_v1/selected_summary.tsv",
+      "sha256": "efef906b60a0fa723f538b57b2d1ad7b6944f51a4a47a0289fb03ec230b23d89"
+    },
+    {
+      "source": "reports/augmentation_sweep_1to5_v1/selected_per_subject.tsv",
+      "release": "saved_results/augmentation_sweep_1to5_v1/selected_per_subject.tsv",
+      "sha256": "4dfc875f675f5935b467b5286e3c2c274ef55a7ae18f08defd4b4ddef2a05a29"
+    },
+    {
+      "source": "reports/augmentation_sweep_1to5_v1/paired_selected_comparisons.tsv",
+      "release": "saved_results/augmentation_sweep_1to5_v1/paired_selected_comparisons.tsv",
+      "sha256": "f2612763c3f833a00a863027c32c298fb45023a2931e7a06c3cadd1b95d1f59d"
+    },
+    {
+      "source": "reports/feature_transformer_v1_transformer/diagnostics.tsv",
+      "release": "saved_results/feature_transformer_v1_transformer/diagnostics.tsv",
+      "sha256": "5c2ff1fafbdda9b28da0e0b6c491b12518887561e48917a9911186f3db2bca2d"
+    },
+    {
+      "source": "reports/feature_transformer_v1_transformer/final_results.json",
+      "release": "saved_results/feature_transformer_v1_transformer/final_results.json",
+      "sha256": "a4b3f46abad5848f263bb4d21dd71b2a6a205500da0777baa06e3779de70644d"
+    },
+    {
+      "source": "reports/stages_8_10/diagnostics_summary.json",
+      "release": "saved_results/stages_8_10/diagnostics_summary.json",
+      "sha256": "ea81f08c4aa968ce5cb89c06a901434986a800c2c36e429103726fd143a829ac"
+    },
+    {
+      "source": "reports/feature_transformer_v1_transformer/per_class_recall.tsv",
+      "release": "saved_results/feature_transformer_v1_transformer/per_class_recall.tsv",
+      "sha256": "1e9685b5b2e1e27ebada9e8b5c5ec3aef70e4bdc0a5044324588d354c7588194"
+    },
+    {
+      "source": "reports/within_medium_fm_10x_v1/selected_ratios.tsv",
+      "release": "saved_results/within_medium_fm_10x_v1/selected_ratios.tsv",
+      "sha256": "81aa46dad349870feeca16c8f6f4d41b48e2cc7ca564a37dba37ac2354c5b80e"
+    },
+    {
+      "source": "reports/within_medium_fm_10x_v1/summary.tsv",
+      "release": "saved_results/within_medium_fm_10x_v1/summary.tsv",
+      "sha256": "329d32a8b08ad10e8a3caf88710fca040bffb772ca0d44fe1329afe00c429507"
+    },
+    {
+      "source": "reports/within_medium_fm_10x_v1/paired_comparisons.json",
+      "release": "saved_results/within_medium_fm_10x_v1/paired_comparisons.json",
+      "sha256": "fd9e372ecc9ab22c9fc41f2547df5326eaa45c9713dc84031e84c2aa2730b88b"
+    },
+    {
+      "source": "reports/stages_6_7/stage6_summary.tsv",
+      "release": "saved_results/stages_6_7/stage6_summary.tsv",
+      "sha256": "e7c6144d43a17b929a840950847ed9dbfedf76dc4f28cba0126f47b187d7e64b"
+    },
+    {
+      "source": "reports/feature_transformer_v1_transformer/summary.tsv",
+      "release": "saved_results/feature_transformer_v1_transformer/summary.tsv",
+      "sha256": "ffab38623070d9a12f3f9a2eae9b8b8aeefcb0037cb3c6ee072fd337a8c5a644"
+    },
+    {
+      "source": "reports/feature_transformer_v1_transformer/exploratory_paired_comparisons.tsv",
+      "release": "saved_results/feature_transformer_v1_transformer/exploratory_paired_comparisons.tsv",
+      "sha256": "b01791411585bde86ddcd589bec1392301ffa01f484e8f385f1e8f2f7a151fe4"
+    },
+    {
+      "source": "reports/stages_8_10/selected_summary.tsv",
+      "release": "saved_results/stages_8_10/selected_summary.tsv",
+      "sha256": "2cba25947dd0a914af4886c699db3f74255318fcf2c36f880a79712b5671bda2"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/scripts/build_paper_figures.py",
+      "release": "scripts/build_paper_figures.py",
+      "sha256": "4a59b472cf66baee543a79815c85e53a1408b785363816c04d297ac5bdca78c5"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/baseline_class_recall.tsv",
+      "release": "paper/tables/baseline_class_recall.tsv",
+      "sha256": "8fe9606e21f165d8f20a203e09afbbd0fcde3c10706986420a35ffe37544a5ef"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/generator_diagnostics.tsv",
+      "release": "paper/tables/generator_diagnostics.tsv",
+      "sha256": "896e22e4bd129c561b1afd1574c64c9fb6f9b76d49e87b5e7a74cd114c78e934"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_baseline_modalities.tsv",
+      "release": "paper/tables/loso_baseline_modalities.tsv",
+      "sha256": "3aa7df9233d8c74078762e0192e1dea46040ef2426cd817949ab7389db4d9b8a"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_fixed_ratios_source.tsv",
+      "release": "paper/tables/loso_fixed_ratios_source.tsv",
+      "sha256": "a2e268881b4a08a809e606b7df0d84c83fa575253a125fb4a123625a74b24705"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_fm_selected_by_subject.tsv",
+      "release": "paper/tables/loso_fm_selected_by_subject.tsv",
+      "sha256": "96f5555c20eca65838209e746e45253b93fcf1e3b8f0c515e52e416f2c6e6a7e"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_ratio_curves.tsv",
+      "release": "paper/tables/loso_ratio_curves.tsv",
+      "sha256": "58cded68a0abb691c05d7979c34fee6d7d315ddc7572d47dccccdcfb13677c67"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_selected_metrics.tsv",
+      "release": "paper/tables/loso_selected_metrics.tsv",
+      "sha256": "529dab6f65ea6465c96b7df37a444aea0ddef408cb320529f723853fdaeee7cb"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_selected_paired_ci.tsv",
+      "release": "paper/tables/loso_selected_paired_ci.tsv",
+      "sha256": "8d4605a0f5cd5f98ab6046c5b4f91ffc1c03c0590afae2d412a7b6a9c8326862"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/loso_selected_ratio_counts.tsv",
+      "release": "paper/tables/loso_selected_ratio_counts.tsv",
+      "sha256": "274b000b0873ac6ebfd130027ff635d054f4a9127873763b43f9d8ce6426a634"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/transformer_c2st_evaluations.tsv",
+      "release": "paper/tables/transformer_c2st_evaluations.tsv",
+      "sha256": "93ea1fb0b661bd6b3912b43ae7766d6cf96663aa84cc4256e72f2f7ebe1dfa27"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/transformer_c2st_histogram.tsv",
+      "release": "paper/tables/transformer_c2st_histogram.tsv",
+      "sha256": "cbf667e8db5f7d49774bffc169bd61f58367b8cf7733340a55fc33bdb9b75666"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/tables/within_person_selected.tsv",
+      "release": "paper/tables/within_person_selected.tsv",
+      "sha256": "520b3148e15ddbe5c6aaa3c2771f4eab1a2c0c677340e8221f9d48eef04af9fc"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/baseline_class_recall.pdf",
+      "release": "paper/figures/baseline_class_recall.pdf",
+      "sha256": "65d3d87c90faf894521e0f8067d2168a8be94b701ecb6dd26f3119ded054bb26"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/baseline_class_recall.png",
+      "release": "paper/figures/baseline_class_recall.png",
+      "sha256": "6285b47a14dcd230d7070daa9a91b0ae764383485a7b31f90e9f112f273926e8"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/captions.md",
+      "release": "paper/figures/captions.md",
+      "sha256": "514b168adae0e411a2c7637792a853dc32ead818b0a02481f4739184c1eeef4e"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/loso_ratio_curves.pdf",
+      "release": "paper/figures/loso_ratio_curves.pdf",
+      "sha256": "6d74a0e0b3aeb4140ede6ce865f322980692e18f0b0eda6e859e98510442f45d"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/loso_ratio_curves.png",
+      "release": "paper/figures/loso_ratio_curves.png",
+      "sha256": "9e58e925591892e13f09a09a11230c2066cf74d93690e0132e97a5b9d9f3e859"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/transformer_c2st_histogram.pdf",
+      "release": "paper/figures/transformer_c2st_histogram.pdf",
+      "sha256": "63886000caff9a004e7038cfee44baa0c421d42c0ff9313e36e04421fa0e5e59"
+    },
+    {
+      "source": "icee 2027/manuscript_v1/figures/transformer_c2st_histogram.png",
+      "release": "paper/figures/transformer_c2st_histogram.png",
+      "sha256": "dee640a7c33db0870a2ca9e4352fd2484d1e177a5381744af7178e5316d428ec"
+    },
+    {
+      "source": "reference_code/Arithmetic_Workload_Estimation-0.0.4/LMBooth-Arithmetic_Workload_Estimation-a26b91d/LICENSE",
+      "release": "LICENSES/Booth-CC0-1.0.txt",
+      "sha256": "d0fd1f1f7de36766f9175435b077382a61366d169bab37002ad7745f7a508427"
+    },
+    {
+      "source": "requirements-initial.txt",
+      "release": "requirements/preprocessing-recorded.txt",
+      "sha256": "2808fdb40744e578a553142850f164d6ce61aff2be9f40d0e29edf8fb6a8c61e"
+    },
+    {
+      "source": "requirements-stages-8-10-lock.txt",
+      "release": "requirements/historical-resmlp-recorded.txt",
+      "sha256": "c8c263d9aa688e85bb85a558b95a63fff98c82246c40b356918dbeecb8f841ab"
+    },
+    {
+      "source": "scripts/build_feature_transformer_report.py",
+      "release": "scripts/build_feature_transformer_report.py",
+      "sha256": "f836b4d3d548bfe8291f98716931feb023aea67ca5f1dce69166a4a1329141de"
+    }
+  ]
+}

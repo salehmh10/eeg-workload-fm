@@ -1,0 +1,83 @@
+{
+  "runtime": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "device": "cuda",
+    "cpu_threads": 2,
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.5.2",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "kind": "transformer",
+  "epochs_measured": 20,
+  "parameter_count": 3934081,
+  "training_seconds": 9.78040480002528,
+  "optimizer_steps": 140,
+  "seconds_per_optimizer_step": 0.06986003428589486,
+  "validation_seconds_four_repeats": 0.10586459998739883,
+  "validation_loss_not_a_quality_result": 411.5512102196324,
+  "generation_rows_measured": 128,
+  "generation_seconds": 1.1003231999929994,
+  "cuda_peak_memory_mib": 956.8369140625,
+  "generation_audit": {
+    "base_clipped_fraction": 0.010926177536231884,
+    "ratio_cells": 1920,
+    "ratio_max_relative_error": 7.439311038817452e-16,
+    "ratio_fraction_over_1pct": 0.0
+  },
+  "full_12fold_3seed_max_epoch_neural_hours": 5.931472179148591,
+  "estimate_excludes": "RF/SVM fits, diagnostics, disk IO, thermal throttling; early stopping can shorten training.",
+  "config": {
+    "run_id": "feature_transformer_v1",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "ratios": [
+      0.25,
+      0.5
+    ],
+    "architecture": {
+      "eeg_dim": 138,
+      "eye_dim": 22,
+      "width": 192,
+      "blocks": 4,
+      "heads": 4,
+      "ff_multiplier": 4,
+      "dropout": 0.1,
+      "memory_tokens": 8
+    },
+    "training": {
+      "max_epochs": 300,
+      "min_epochs": 50,
+      "validation_every": 5,
+      "patience_checks": 12,
+      "batch_size": 64,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "ema_decay": 0.999,
+      "ema_warmup": true,
+      "gradient_clip": 1.0,
+      "condition_dropout": 0.1,
+      "validation_noise_repeats": 4,
+      "checkpoint_every": 5
+    },
+    "sampling": {
+      "steps": 32,
+      "batch_size": 64,
+      "solver": "Euler",
+      "cfg": false
+    },
+    "protocol": "Frozen nested LOSO; early stopping on existing trial split; ratio selection on inner held-out people; all transforms train-only; feature generation only.",
+    "constraints": "Generate 138 remaining columns; reconstruct exactly 15 theta/alpha, theta/beta, alpha/beta ratios. Other derived identities are not guaranteed. Clip only generated base columns to their training range.",
+    "comparison": "All new neural arms share the corrected EMA, 138-dimensional objective and ratio reconstruction. Historical outputs remain separate. Outer outcomes are exploratory on an already examined cohort.",
+    "cpu_threads": 2
+  },
+  "utc": "2026-12-08T07:38:47.844083+00:00"
+}

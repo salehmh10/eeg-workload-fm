@@ -1,0 +1,217 @@
+{
+  "cli_help": [
+    {
+      "script": "adapted_stage",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "audit_augmentation_sweep",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "audit_within_medium_fm",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "audit_within_subject",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "build_feature_transformer_report",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "build_paper_figures",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "evaluate_medium_light",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "fetch_reference",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "finalize_stages_3_5",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "finalize_within_parent",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "prepare_reference_pipeline",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "prepare_within_subject_data",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "report_within_medium_fm",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_adapted_pipeline",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_augmentation_sweep",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_feature_transformer",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_medium_sweep_10x",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_stages_6_7",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_stages_8_10",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_within_medium_fm",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "run_within_subject",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "summarize_feature_transformer",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "summarize_stages_6_7",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "summarize_stages_8_10",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "script": "verify_release",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "tables_numeric_exact": [
+    "baseline_class_recall.tsv",
+    "generator_diagnostics.tsv",
+    "loso_baseline_modalities.tsv",
+    "loso_fixed_ratios_source.tsv",
+    "loso_fm_selected_by_subject.tsv",
+    "loso_ratio_curves.tsv",
+    "loso_selected_metrics.tsv",
+    "loso_selected_paired_ci.tsv",
+    "loso_selected_ratio_counts.tsv",
+    "transformer_c2st_evaluations.tsv",
+    "transformer_c2st_histogram.tsv",
+    "within_person_selected.tsv"
+  ],
+  "figures": [
+    {
+      "file": "baseline_class_recall.pdf",
+      "byte_equal": true
+    },
+    {
+      "file": "baseline_class_recall.png",
+      "byte_equal": true
+    },
+    {
+      "file": "loso_ratio_curves.pdf",
+      "byte_equal": true
+    },
+    {
+      "file": "loso_ratio_curves.png",
+      "byte_equal": true
+    },
+    {
+      "file": "transformer_c2st_histogram.pdf",
+      "byte_equal": true
+    },
+    {
+      "file": "transformer_c2st_histogram.png",
+      "byte_equal": true
+    }
+  ],
+  "no_training": true,
+  "clean_figure_environment": {
+    "python": "3.12.3",
+    "dependency_lock": "requirements/figures-validated-lock.txt",
+    "pip_check": "PASS",
+    "archive_verifier": "PASS",
+    "tables_numeric_exact": [
+      "baseline_class_recall.tsv",
+      "generator_diagnostics.tsv",
+      "loso_baseline_modalities.tsv",
+      "loso_fixed_ratios_source.tsv",
+      "loso_fm_selected_by_subject.tsv",
+      "loso_ratio_curves.tsv",
+      "loso_selected_metrics.tsv",
+      "loso_selected_paired_ci.tsv",
+      "loso_selected_ratio_counts.tsv",
+      "transformer_c2st_evaluations.tsv",
+      "transformer_c2st_histogram.tsv",
+      "within_person_selected.tsv"
+    ],
+    "figures": [
+      {
+        "file": "baseline_class_recall.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "baseline_class_recall.png",
+        "byte_equal": true
+      },
+      {
+        "file": "loso_ratio_curves.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "loso_ratio_curves.png",
+        "byte_equal": true
+      },
+      {
+        "file": "transformer_c2st_histogram.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "transformer_c2st_histogram.png",
+        "byte_equal": true
+      }
+    ],
+    "no_training": true
+  }
+}
