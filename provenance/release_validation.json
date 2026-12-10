@@ -213,5 +213,188 @@
       }
     ],
     "no_training": true
+  },
+  "first_public_clone_validation": {
+    "public_repository": "https://github.com/salehmh10/eeg-workload-fm",
+    "commit": "2b3828e48ad3d353e45ad3a4586d040a77c61c11",
+    "anonymous_clone": true,
+    "file_count": 96,
+    "git_blob_bytes_equal_staging": true,
+    "cli_help": [
+      {
+        "script": "adapted_stage.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "audit_augmentation_sweep.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "audit_within_medium_fm.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "audit_within_subject.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "build_feature_transformer_report.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "build_paper_figures.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "evaluate_medium_light.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "fetch_reference.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "finalize_stages_3_5.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "finalize_within_parent.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "prepare_reference_pipeline.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "prepare_within_subject_data.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "report_within_medium_fm.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_adapted_pipeline.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_augmentation_sweep.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_feature_transformer.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_medium_sweep_10x.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_stages_6_7.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_stages_8_10.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_within_medium_fm.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "run_within_subject.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "summarize_feature_transformer.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "summarize_stages_6_7.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "summarize_stages_8_10.py",
+        "returncode": 0,
+        "error": ""
+      },
+      {
+        "script": "verify_release.py",
+        "returncode": 0,
+        "error": ""
+      }
+    ],
+    "tables_numeric_exact": [
+      "baseline_class_recall.tsv",
+      "generator_diagnostics.tsv",
+      "loso_baseline_modalities.tsv",
+      "loso_fixed_ratios_source.tsv",
+      "loso_fm_selected_by_subject.tsv",
+      "loso_ratio_curves.tsv",
+      "loso_selected_metrics.tsv",
+      "loso_selected_paired_ci.tsv",
+      "loso_selected_ratio_counts.tsv",
+      "transformer_c2st_evaluations.tsv",
+      "transformer_c2st_histogram.tsv",
+      "within_person_selected.tsv"
+    ],
+    "figures_clean_environment": [
+      {
+        "file": "baseline_class_recall.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "baseline_class_recall.png",
+        "byte_equal": true
+      },
+      {
+        "file": "loso_ratio_curves.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "loso_ratio_curves.png",
+        "byte_equal": true
+      },
+      {
+        "file": "transformer_c2st_histogram.pdf",
+        "byte_equal": false
+      },
+      {
+        "file": "transformer_c2st_histogram.png",
+        "byte_equal": true
+      }
+    ],
+    "no_training": true,
+    "synthetic_tests": {
+      "primary_sweep": 7,
+      "within_extension": 3,
+      "all_passed": true,
+      "models_fitted": false
+    },
+    "reference_fetch_and_hash_check": "PASS",
+    "note": "Checks on the first complete public commit; followed by provenance-only LF normalization and recording of these checks. Research code and archived results are unchanged."
   }
 }
