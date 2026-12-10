@@ -1,0 +1,239 @@
+{
+  "status": "complete",
+  "subjects": 12,
+  "windows": 704,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "comparison": [
+    {
+      "model": "svm_rbf",
+      "arm": "real",
+      "accuracy": 0.516317460191,
+      "balanced_accuracy": 0.513688023374,
+      "macro_f1": 0.44704859946
+    },
+    {
+      "model": "svm_rbf",
+      "arm": "duplicate",
+      "accuracy": 0.52039437939,
+      "balanced_accuracy": 0.523284218019,
+      "macro_f1": 0.463554995577
+    },
+    {
+      "model": "svm_rbf",
+      "arm": "gaussian_class_subject",
+      "accuracy": 0.506822747159,
+      "balanced_accuracy": 0.516025608256,
+      "macro_f1": 0.448757225161
+    },
+    {
+      "model": "svm_rbf",
+      "arm": "gaussian_class_subject_eye",
+      "accuracy": 0.512695584795,
+      "balanced_accuracy": 0.51298416172,
+      "macro_f1": 0.447631375127
+    },
+    {
+      "model": "svm_rbf",
+      "arm": "transformer",
+      "accuracy": 0.516890713267,
+      "balanced_accuracy": 0.501536852543,
+      "macro_f1": 0.449793243052
+    },
+    {
+      "model": "svm_rbf",
+      "arm": "fm_previous",
+      "accuracy": 0.5215095163896667,
+      "balanced_accuracy": 0.51529548491725,
+      "macro_f1": 0.45533071294383337
+    },
+    {
+      "model": "random_forest",
+      "arm": "real",
+      "accuracy": 0.52478684189,
+      "balanced_accuracy": 0.480119337631,
+      "macro_f1": 0.413004600704
+    },
+    {
+      "model": "random_forest",
+      "arm": "duplicate",
+      "accuracy": 0.538404561002,
+      "balanced_accuracy": 0.489903302995,
+      "macro_f1": 0.430156825365
+    },
+    {
+      "model": "random_forest",
+      "arm": "gaussian_class_subject",
+      "accuracy": 0.525034466676,
+      "balanced_accuracy": 0.483258772301,
+      "macro_f1": 0.420004380373
+    },
+    {
+      "model": "random_forest",
+      "arm": "gaussian_class_subject_eye",
+      "accuracy": 0.524271594663,
+      "balanced_accuracy": 0.479542979833,
+      "macro_f1": 0.415897159835
+    },
+    {
+      "model": "random_forest",
+      "arm": "transformer",
+      "accuracy": 0.529096907283,
+      "balanced_accuracy": 0.485784399891,
+      "macro_f1": 0.420673574339
+    },
+    {
+      "model": "random_forest",
+      "arm": "fm_previous",
+      "accuracy": 0.5225158834528334,
+      "balanced_accuracy": 0.47573666090583333,
+      "macro_f1": 0.409046292784
+    }
+  ],
+  "paired_controls": [
+    {
+      "model": "random_forest",
+      "control": "real",
+      "delta_ba": 0.00566506225927,
+      "ci_low": -0.0149933733813,
+      "ci_high": 0.0286180093912,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "model": "random_forest",
+      "control": "duplicate",
+      "delta_ba": -0.00411890310441,
+      "ci_low": -0.0207758969575,
+      "ci_high": 0.0155008818342,
+      "p": 0.4130859375,
+      "p_holm": 1.0
+    },
+    {
+      "model": "random_forest",
+      "control": "gaussian_class_subject",
+      "delta_ba": 0.00252562759004,
+      "ci_low": -0.0109145996322,
+      "ci_high": 0.0143592325028,
+      "p": 0.4921875,
+      "p_holm": 1.0
+    },
+    {
+      "model": "random_forest",
+      "control": "gaussian_class_subject_eye",
+      "delta_ba": 0.00624142005785,
+      "ci_low": -0.0154101079632,
+      "ci_high": 0.0343560104162,
+      "p": 0.791015625,
+      "p_holm": 1.0
+    },
+    {
+      "model": "svm_rbf",
+      "control": "real",
+      "delta_ba": -0.0121511708307,
+      "ci_low": -0.028287162791,
+      "ci_high": 0.00555113663548,
+      "p": 0.20361328125,
+      "p_holm": 1.0
+    },
+    {
+      "model": "svm_rbf",
+      "control": "duplicate",
+      "delta_ba": -0.0217473654752,
+      "ci_low": -0.0419053898553,
+      "ci_high": -0.00462298572484,
+      "p": 0.0341796875,
+      "p_holm": 0.2734375
+    },
+    {
+      "model": "svm_rbf",
+      "control": "gaussian_class_subject",
+      "delta_ba": -0.0144887557126,
+      "ci_low": -0.0316690678708,
+      "ci_high": 0.00399328826181,
+      "p": 0.1513671875,
+      "p_holm": 1.0
+    },
+    {
+      "model": "svm_rbf",
+      "control": "gaussian_class_subject_eye",
+      "delta_ba": -0.0114473091768,
+      "ci_low": -0.0238208916389,
+      "ci_high": 0.000576663786205,
+      "p": 0.1474609375,
+      "p_holm": 1.0
+    }
+  ],
+  "paired_previous": [
+    {
+      "model": "svm_rbf",
+      "control": "previous_resmlp",
+      "delta_ba": -0.013758632373916668,
+      "ci_low": -0.03227537845802085,
+      "ci_high": 0.00337446298525625,
+      "p": 0.2060546875,
+      "subjects_improved": 4,
+      "subjects_worse": 7,
+      "p_holm_two_historical_comparisons": 0.412109375
+    },
+    {
+      "model": "random_forest",
+      "control": "previous_resmlp",
+      "delta_ba": 0.01004773898474999,
+      "ci_low": -0.024974932445468764,
+      "ci_high": 0.04602774205837288,
+      "p": 0.7001953125,
+      "subjects_improved": 6,
+      "subjects_worse": 5,
+      "p_holm_two_historical_comparisons": 0.7001953125
+    }
+  ],
+  "diagnostics": {
+    "mmd2_eeg": 0.20934440692811113,
+    "mmd2_joint": 0.1842048108515639,
+    "mmd2_joint_shuffled_eye": 0.18379031318626668,
+    "seen_flow_loss": 222.84518635287571,
+    "seen_shuffled_flow_loss": 222.9084922140833,
+    "eye_regression_real_mse": 34.07540552688058,
+    "eye_regression_synthetic_mse": 0.9885563014136667,
+    "eye_regression_shuffled_mse": 1.1490299939351942,
+    "c2st_auc_subject_held_out": 0.5385849417917534,
+    "c2st_mean_abs_distance_from_half": 0.3112752724696739,
+    "training_anchor_nn_median": 4.396698900994722,
+    "training_leave_one_out_nn_median": 4.39755996765,
+    "training_anchor_near_copy_fraction": 0.0,
+    "c2st_auc_min": 0.005912389142703575,
+    "c2st_auc_max": 0.999462510077936,
+    "c2st_auc_fraction_below_half": 0.4166666666666667,
+    "generated_ratio_cells_checked": 903825,
+    "generated_ratio_max_relative_error": 5.1725658516453685e-15,
+    "generated_ratio_fraction_over_1pct": 0.0
+  },
+  "training": {
+    "sum_recorded_completed_fold_hours": 2.775896486722211,
+    "selected_epochs_min": 45,
+    "selected_epochs_max": 140,
+    "selected_epochs_median": 97.5,
+    "selected_epochs_at_maximum": 0,
+    "excludes": "User idle time before recovery and failed partial attempt; fold 12 includes resumed work."
+  },
+  "validation": {
+    "folds": 12,
+    "checkpoints": 108,
+    "augmentation_files": 504,
+    "classifier_replays": 600,
+    "generation_replays": 24,
+    "status": "PASS"
+  },
+  "recovery": "Final fold resumed from the original checkpoint; original finite-gradient guard, code, parameters and split unchanged. Initial error did not reproduce; root cause unconfirmed.",
+  "limitations": [
+    "Historical ResMLP comparison also changes EMA, feature-ratio constraints and software runtime; not an isolated architecture ablation.",
+    "New Gaussian/duplicate controls use the ratio selected by the new Transformer.",
+    "Same cohort examined previously; comparisons exploratory.",
+    "Inference-only condition dropout ablations; overlapping inner validation subjects.",
+    "Per-person unlabeled calibration and offline preprocessing inherited."
+  ]
+}

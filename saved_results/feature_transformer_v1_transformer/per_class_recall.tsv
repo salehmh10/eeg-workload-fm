@@ -1,0 +1,13 @@
+model	arm	class_id	recall	class_label
+random_forest	real	0	0.3253968253968254	tutorial
+random_forest	real	1	0.6380001238696891	low
+random_forest	real	2	0.4769610636277302	high
+random_forest	transformer	0	0.3326719576719577	tutorial
+random_forest	transformer	1	0.6458968165489904	low
+random_forest	transformer	2	0.47878442545109207	high
+svm_rbf	real	0	0.48650793650793656	tutorial
+svm_rbf	real	1	0.49948016020479785	low
+svm_rbf	real	2	0.5550759734093068	high
+svm_rbf	transformer	0	0.4396825396825397	tutorial
+svm_rbf	transformer	1	0.5249058590362938	low
+svm_rbf	transformer	2	0.5400221589110478	high
