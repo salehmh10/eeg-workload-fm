@@ -1,0 +1,7 @@
+model	arm	class_id	recall	class_label	recall_percent
+random_forest	real	0	0.325396825397	tutorial	32.5396825397
+random_forest	real	1	0.63800012387	low	63.800012387
+random_forest	real	2	0.476961063628	high	47.6961063628
+svm_rbf	real	0	0.486507936508	tutorial	48.6507936508
+svm_rbf	real	1	0.499480160205	low	49.9480160205
+svm_rbf	real	2	0.555075973409	high	55.5075973409

@@ -1,0 +1,7 @@
+protocol	classifier	real_ba_percent	fm_selected_ba_percent	difference_pp	ci95_low_pp	ci95_high_pp	wilcoxon_p	holm_p	holm_family	n_people	improved_people
+overlap3_seconds_trial80	logreg	64.071759758	64.5607255248	0.488965766744	-2.38693867861	3.36743374938	0.7333984375	1	six_selected_FM_vs_real_comparisons	12	5
+overlap3_seconds_trial80	rf	59.6553664201	60.4337546985	0.778388278388	-2.17236467236	4.22749061638	0.9453125	1	six_selected_FM_vs_real_comparisons	12	3
+overlap3_seconds_trial80	svm	57.1912383187	59.8891655428	2.69792722407	-0.720086800152	6.78982302798	0.365234375	1	six_selected_FM_vs_real_comparisons	12	6
+six_seconds_trial80	logreg	75.0462962963	72.700617284	-2.34567901235	-6.97530864198	3.11728395062	0.296875	1	six_selected_FM_vs_real_comparisons	12	1
+six_seconds_trial80	rf	58.0092592593	57.0679012346	-0.941358024691	-7.28472222222	6.82098765432	0.578125	1	six_selected_FM_vs_real_comparisons	12	3
+six_seconds_trial80	svm	65.2314814815	63.950617284	-1.28086419753	-3.65740740741	1.04938271605	0.4375	1	six_selected_FM_vs_real_comparisons	12	1
