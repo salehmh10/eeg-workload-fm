@@ -1,0 +1,9 @@
+model	control	delta_ba	ci95_low	ci95_high	subjects_improved	interpretation
+svm_rbf	real	-0.006584362139917681	-0.015912208504801056	0.0	0	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+svm_rbf	duplicate	-0.002780717225161669	-0.015102880658436221	0.006760728982951214	1	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+svm_rbf	gaussian_class_subject	-0.008943758573388194	-0.02271604938271604	0.0	0	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+svm_rbf	gaussian_class_subject_eye	-0.00043307858122672294	-0.005267489711934151	0.003968253968253982	1	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+random_forest	real	-0.026723931820550172	-0.06469763998749505	0.0	0	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+random_forest	duplicate	-0.010980222139642429	-0.02732813080639168	0.0	0	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+random_forest	gaussian_class_subject	0.01192162849972834	0.0	0.0356605138167135	2	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
+random_forest	gaussian_class_subject_eye	-2.695312679208232e-05	-0.021448380747897622	0.021367521367521375	1	Exploratory subject bootstrap; overlapping training folds; no refitting in bootstrap.
