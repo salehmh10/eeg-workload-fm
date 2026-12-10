@@ -1,0 +1,15 @@
+{
+  "run_id": "within_medium_fm_10x_v1",
+  "parent_run": "within_medium_fm_v1",
+  "max_ratio": 10,
+  "new_ratios": [4, 5, 6, 7, 8, 9, 10],
+  "all_ratios": [0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "arms": ["fm", "duplicate", "gaussian"],
+  "seeds": [11, 22, 33],
+  "protocols": ["six_seconds_trial80", "overlap3_seconds_trial80"],
+  "anchor_seed_offset": 50000,
+  "flow_seed_offset": 60000,
+  "gaussian_seed_offset": 70000,
+  "export_ratios": [10],
+  "policy": "Reuse frozen inner and outer medium FM checkpoints. Preserve the original first 3N synthetic rows exactly and append seven permutation blocks. No neural retraining. Reuse ratios through 3x; evaluate 4x through 10x with unchanged real-only validation/test partitions and frozen classifier hyperparameters. Select ratios using inner validation only, including zero, preferring smaller ratios on exact ties. Previously inspected outer cohort: exploratory results."
+}

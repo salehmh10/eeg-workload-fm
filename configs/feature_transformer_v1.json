@@ -1,0 +1,21 @@
+{
+  "run_id": "feature_transformer_v1",
+  "seeds": [11, 22, 33],
+  "ratios": [0.25, 0.5],
+  "architecture": {
+    "eeg_dim": 138, "eye_dim": 22, "width": 192, "blocks": 4,
+    "heads": 4, "ff_multiplier": 4, "dropout": 0.1, "memory_tokens": 8
+  },
+  "training": {
+    "max_epochs": 300, "min_epochs": 50, "validation_every": 5,
+    "patience_checks": 12, "batch_size": 64, "learning_rate": 0.0003,
+    "weight_decay": 0.0001, "ema_decay": 0.999, "ema_warmup": true,
+    "gradient_clip": 1.0, "condition_dropout": 0.1,
+    "validation_noise_repeats": 4, "checkpoint_every": 5
+  },
+  "sampling": {"steps": 32, "batch_size": 64, "solver": "Euler", "cfg": false},
+  "protocol": "Frozen nested LOSO; early stopping on existing trial split; ratio selection on inner held-out people; all transforms train-only; feature generation only.",
+  "constraints": "Generate 138 remaining columns; reconstruct exactly 15 theta/alpha, theta/beta, alpha/beta ratios. Other derived identities are not guaranteed. Clip only generated base columns to their training range.",
+  "comparison": "All new neural arms share the corrected EMA, 138-dimensional objective and ratio reconstruction. Historical outputs remain separate. Outer outcomes are exploratory on an already examined cohort.",
+  "cpu_threads": 2
+}

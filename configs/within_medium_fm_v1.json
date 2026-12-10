@@ -1,0 +1,18 @@
+{
+  "run_id": "within_medium_fm_v1",
+  "protocols": ["six_seconds_trial80", "overlap3_seconds_trial80"],
+  "seeds": [11, 22, 33],
+  "ratios": [0.5, 1, 2, 3],
+  "architecture": {"eeg_dim": 138, "eye_dim": 22, "width": 256, "blocks": 3, "dropout": 0.15},
+  "training": {
+    "max_epochs": 600, "min_epochs": 100, "validation_every": 20,
+    "patience_checks": 8, "batch_size": 64, "learning_rate": 0.0003,
+    "weight_decay": 0.001, "ema_decay": 0.999, "gradient_clip": 1.0,
+    "condition_dropout": 0.1, "validation_noise_repeats": 16, "checkpoint_every": 100
+  },
+  "sampling": {"steps": 32, "batch_size": 256},
+  "inner_split_seed": 20261209,
+  "classifier_policy": "Reuse each person's real-only inner-CV hyperparameters; refit preprocessing on real fitting rows only; same settings for all arms and ratios.",
+  "ratio_selection": "Inner 20% grouped holdout mean BA across 3 seeds; include zero and prefer smaller ratio on ties. Outer test is not used for selection.",
+  "arms": ["fm", "duplicate", "gaussian"]
+}

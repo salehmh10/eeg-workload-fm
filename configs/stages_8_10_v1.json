@@ -1,0 +1,18 @@
+{
+  "run_id": "stages_8_10_v1",
+  "seeds": [11, 22, 33],
+  "ratios": [0.25, 0.5],
+  "architecture": {"eeg_dim": 153, "eye_dim": 22, "width": 128, "blocks": 3, "dropout": 0.1, "eye_embedding": 64, "class_embedding": 16, "subject_embedding": 16, "time_embedding": 64},
+  "training": {"max_epochs": 300, "min_epochs": 50, "validation_every": 5, "patience_checks": 12, "batch_size": 128, "learning_rate": 0.001, "weight_decay": 0.0001, "ema_decay": 0.999, "gradient_clip": 1.0, "condition_dropout": 0.1, "validation_noise_repeats": 4},
+  "sampling": {"solver": "Euler", "steps": 32, "cfg": false, "clip_to_training_range": true},
+  "objective": "x_t=(1-t)*noise+t*EEG; target=EEG-noise; unweighted MSE",
+  "epoch_selection": "Per fold and seed: minimum fixed-noise EMA flow loss on pre-existing generator validation trials; all transforms fit on generator training trials only. Refit inner and outer generators from scratch for that selected epoch count.",
+  "augmentation": "Generate EEG only; retain real training anchor eye/class/subject. Same anchors, ratios and seeds as stages 6-7. Frozen real-only classifier hyperparameters and preprocessing.",
+  "ratio_selection": "Per classifier: maximize inner-validation subject-mean BA averaged over three seeds, then Macro-F1, then smaller ratio. Freeze before outer evaluation.",
+  "diagnostics": "Inner validation subjects only, with null identity for unseen people. Seen-subject flow-loss eye-shuffle additionally uses generator validation trials. Joint EEG-eye MMD bandwidth fitted on real inner training; C2ST leave-one-inner-validation-subject-out; real-trained Ridge eye prediction; nearest-neighbor distance; TSTR.",
+  "ablations": "Inference-only eye-null and subject-null interventions on the same dropout-trained model; utility evaluated only on inner validation, never selected using outer test. Independent 10% dropout per eye/class/subject condition; time never dropped.",
+  "constraints": "Feature generation, not raw EEG; no exact derived-feature identity enforcement. All validation diagnostics are exploratory. No MiniG8 or DDPM selection from outer outcomes.",
+  "cpu_threads": 1,
+  "workers": 3,
+  "bootstrap_repetitions": 10000
+}
