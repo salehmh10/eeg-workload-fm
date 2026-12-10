@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  If you use this research code, please cite this repository. It accompanies
+  the unsubmitted manuscript named below; no publication DOI or acceptance
+  is claimed.
+type: software
+title: "Conditional Flow-Matching Augmentation for Subject-Independent EEG Workload Classification: A Controlled Evaluation"
+authors:
+  - family-names: Kazemeiny Moghaddam
+    given-names: Reza
+    affiliation: Department of Electrical Engineering, Sharif University of Technology
+  - family-names: Mohammadhasani
+    given-names: Saleh
+    affiliation: Department of Electrical Engineering, Sharif University of Technology
+  - family-names: Shamsollahi
+    given-names: Mohammad Bagher
+    affiliation: Department of Electrical Engineering, Sharif University of Technology
+license: MIT
+repository-code: https://github.com/salehmh10/eeg-workload-fm
+keywords:
+  - EEG
+  - workload
+  - flow matching
+  - subject-independent evaluation
+  - synthetic augmentation

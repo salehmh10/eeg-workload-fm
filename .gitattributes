@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.cff text eol=lf
+# Preserve archived result bytes and their source checksums.
+saved_results/** -text
+paper/** -text
+*.png binary
+*.pdf binary
